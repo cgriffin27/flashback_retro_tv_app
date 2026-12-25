@@ -1,0 +1,151 @@
+[
+    {
+        "number": 2,
+        "name": "LOONEY TUNES",
+        "description": "Saturday morning classics & vintage ads",
+        "playlist": [
+            {
+                "title":"Looney Tunes: Carrot Rabbit",
+                "url":"https://www.supercartoons.net/looney-tunes/14-carrot-rabbit.mp4",
+                "duration": 434
+            },
+            {
+                "title": "Looney Tunes: Ring Wing-Ding",
+                "url": "https://www.supercartoons.net/looney-tunes/3-ring-wing-ding.mp4",
+                "duration": 376
+            },
+            {
+                "title": "Looney Tunes: Ball Bunny",
+                "url": "https://www.supercartoons.net/looney-tunes/8-ball-bunny.mp4",
+                "duration": 430
+            },
+            {
+                "title": "A-Haunting We Will Go",
+                "url": "https://www.supercartoons.net/looney-tunes/a-haunting-we-will-go.mp4",
+                "duration": 381
+            },
+            {
+                "title": "A-Lad-in His Lamp",
+                "url": "https://www.supercartoons.net/looney-tunes/a-lad-in-his-lamp.mp4",
+                "duration": 439
+            },
+            {
+                "title": "The Abominable Snow Rabbit",
+                "url": "https://www.supercartoons.net/looney-tunes/the-abominable-snow-rabbit.mp4",
+                "duration": 365
+            },
+            {
+                "title": "Acrobatty Bunny",
+                "url": "https://www.supercartoons.net/looney-tunes/acrobatty-bunny.mp4",
+                "duration": 467
+            },
+            {
+                "title": "Adventures of the Road-Runner",
+                "url": "https://www.supercartoons.net/looney-tunes/adventures-of-the-road-runner.mp4",
+                "duration": 1555
+            },
+            {
+                "title": "Ain't She Tweet",
+                "url": "https://www.supercartoons.net/looney-tunes/aint-she-tweet.mp4",
+                "duration": 430
+            },
+            {
+                "title": "Ain't That Ducky",
+                "url": "https://www.supercartoons.net/looney-tunes/aint-that-ducky.mp4",
+                "duration": 417
+            },
+            {
+                "title": "All a Bir-r-r-d",
+                "url": "https://www.supercartoons.net/looney-tunes/all-a-bir-r-r-d.mp4",
+                "duration": 442
+            },
+            {
+                "title": "All Fowled Up",
+                "url": "https://www.supercartoons.net/looney-tunes/all-fowled-up.mp4",
+                "duration": 399
+            }
+        ]
+    },
+    {
+        "number": 3,
+        "name": "ECW WRESTLING",
+        "description": "Classic Wrestling",
+        "playlist": [
+        {
+            "title": "ECW Jan 02, 1999",
+            "url": "https://archive.org/download/re-c-dub-1999-complete/1999/Hardcore%20TV/01%20%20-%20January%202nd%201999.mp4",
+            "duration": 3561
+        },
+        {
+            "title": "ECW Jan 09th, 1999",
+            "url": "https://archive.org/download/re-c-dub-1999-complete/1999/Hardcore%20TV/02%20-%20January%209th%201999.mp4",
+            "duration": 3147
+        },
+            {
+            "title": "ECW Jan 16th, 1999",
+            "url": "https://archive.org/download/re-c-dub-1999-complete/1999/Hardcore%20TV/03%20-%20January%2016th%201999.mp4",
+            "duration": 3209
+            },
+            {
+                "title": "ECW Barely Legal 1997",
+                "url": "https://archive.org/download/ecw-barely-legal-1997/ECW%20Barely%20Legal%201997.mp4",
+                "duration": 9630
+            },
+            {
+                "title": "ECW When Worlds Collide 1994",
+                "url": "https://archive.org/download/ecw-when-worlds-collide-original-vhs/ECW%20When%20Worlds%20Collide%20%28Original%20VHS%29.mp4",
+                "duration": 6340
+            },
+            {
+                "title": "ECW January 2nd, 1996",
+                "url": "https://archive.org/download/wce96v3/01%20-%20January%202nd.mp4",
+                "duration": 3192
+            },
+            {
+                "title": "ECW January 9th, 1996",
+                "url": "https://archive.org/download/wce96v3/02%20-%20January%209th.mp4",
+                "duration": 3320
+            }
+        ]
+    },
+    {
+        "number": 4,
+        "name": "NATURE",
+        "description": "Wildlife & Nature",
+        "playlist": [
+            {
+                "title": "Echo of the Elephants",
+                "url": "https://archive.org/download/EchooftheElephants/Nature.S11E15.Echo.of.the.Elephants.1993.DVDRip.DD2.0.x264-astro.mp4",
+                "duration": 3411
+            },
+            {
+                "title": "Jane Goodall's Wild Chimpanzees",
+                "url": "https://archive.org/download/JaneGoodallsWildChimpanzees/Nature.S14E11.Jane.Goodalls.Wild.Chimpanzees.1996.DVDRip.DD2.0.x264-astro.mp4",
+                "duration": 1071
+            },
+            {
+                "title": "Sled Dogs: An Alaskan Epic",
+                "url": "https://archive.org/download/SledDogsAnAlaskanEpic/Nature.S18E04.Sled.Dogs.An.Alaskan.Epic.1999.DVDRip.DD2.0.x264-astro.mp4",
+                "duration": 3242
+            }
+        ]
+    },
+    {
+        "number": 5,
+        "name": "THE PRICE IS RIGHT",
+        "description": "Classic Bob Barker The Price is Right",
+        "playlist": [
+            {
+                "title": "September 18th, 1982",
+                "url": "https://archive.org/download/tpir-4584d/tpir-4584d.mp4",
+                "duration": 3607
+            },
+            {
+                "title": "December 29th, 1982",
+                "url": "https://archive.org/download/tpir-4733d-gsn/tpir-4733d.mp4",
+                "duration": 3689
+            }
+        ]
+    }
+
+]

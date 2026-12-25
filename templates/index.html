@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device=width, initial-scale=1.0">
+        <title>Flashback TV</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <div class="tv-container">
+            <video id="tv-player" controls autoplay muted playsinline></video>
+            <div class="channel-osd" id="channel-osd">CH 2 - CARTOONS</div>
+        </div>
+
+        <div class="remote-bar">
+            <button id="prev-btn">▼ CH DOWN</button>
+            <div class="now-info">
+                <span id="now-title">LOADING BROADCAST...</span>
+                <small id="up-next-title"></small>
+            </div>
+            <button id="next-btn">▲ CH UP</button>
+        </div>
+
+        <div class="guide-box">
+            <div class="guide-header">
+                <span>FLASHBACK TV CABLE GUIDE</span>
+                <span id="clock">12:00 PM</span>
+            </div>
+            <div id="guide-list" class="guide-list">
+
+            </div>
+        </div>
+
+        <script src="{{url_for('static', filename='guide.js') }}"></script>
+    </body>
+</html>
