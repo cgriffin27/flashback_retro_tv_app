@@ -63,12 +63,129 @@
                 "title": "All Fowled Up",
                 "url": "https://www.supercartoons.net/looney-tunes/all-fowled-up.mp4",
                 "duration": 399
+            },
+            {
+                "title": "Along Came Daffy",
+                "url": "https://www.supercartoons.net/looney-tunes/along-came-daffy.mp4",
+                "duration": 414
+            },
+            {
+                "title": "Alpine Antics",
+                "url": "https://www.supercartoons.net/looney-tunes/alpine-antics.mp4",
+                "duration": 415
+            },
+            {
+                "title": "Ant Pasted",
+                "url": "https://www.supercartoons.net/looney-tunes/ant-pasted.mp4",
+                "duration": 419
+            },
+            {
+                "title": "The Astroduck",
+                "url": "https://www.supercartoons.net/looney-tunes/the-astroduck.mp4",
+                "duration": 372
+            },
+            {
+                "title": "Baby Bottleneck",
+                "url": "https://www.supercartoons.net/looney-tunes/baby-bottleneck.mp4",
+                "duration": 424
+            },
+            {
+                "title": "Barbary-Coast Bunny",
+                "url": "https://www.supercartoons.net/looney-tunes/barbary-coast-bunny.mp4",
+                "duration": 412
+            },
+            {
+                "title": "Baseball Bugs",
+                "url": "https://www.supercartoons.net/looney-tunes/baseball-bugs.mp4",
+                "duration": 457
+            },
+            {
+                "title": "The Bashful Buzzard",
+                "url": "https://www.supercartoons.net/looney-tunes/the-bashful-buzzard.mp4",
+                "duration": 404
+            },
+            {
+                "title": "Baton Bunny",
+                "url": "https://www.supercartoons.net/looney-tunes/baton-bunny.mp4",
+                "duration": 386
+            },
+            {
+                "title": "Bear Feat",
+                "url": "https://www.supercartoons.net/looney-tunes/bear-feat.mp4",
+                "duration": 413
+            },
+            {
+                "title": "A Bear for Punishment",
+                "url": "https://www.supercartoons.net/looney-tunes/a-bear-for-punishment.mp4",
+                "duration": 433
             }
         ]
     },
     {
         "number": 3,
-        "name": "ECW WRESTLING",
+        "name": "PBS CLASSICS",
+        "description": "Sesame Street, Reading Rainbow, and more PBS classics.",
+        "playlist": [
+            {
+                "title": "Sesame Street: The Cowmonster Pair",
+                "url": "https://archive.org/download/sesame-street-s-40-e-01-frankly-its-becoming-a-habitat/Sesame%20Street_S40E02_The%20Cowmonster%20Pair.ia.mp4",
+                "duration": 3256
+            },
+            {
+                "title": "Clifford the Big Red Dog Christmas Special",
+                "url": "https://archive.org/download/clifford-the-big-red-dog-season-3-episode-44-christmas-special-pbs-broadcast-ope/Clifford%20the%20Big%20Red%20Dog%20Season%203%20Episode%2044_%20Christmas%20Special%20%28PBS%20Broadcast%29%20%28Opening%20and%20Closing%20-%20Made%20with%20Clipchamp.ia.mp4",
+                "duration": 664
+            },
+            {
+                "title": "Reading Rainbow: September 19th, 1991",
+                "url": "https://archive.org/download/reading-rainbow-s-09-e-74-galimoto-september-19-1991/Reading%20Rainbow%20S09E74%20Galimoto%20%28September%2019%2C%201991%29.ia.mp4",
+                "duration": 1713
+            },
+            {
+                "title": "The Berenstain Bears: Get Ready for Spring",
+                "url": "https://archive.org/download/bb-get-ready-for-spring-cdn/BB%20Get%20Ready%20for%20Spring%20CDN10.mp4",
+                "duration": 815
+            },
+            {
+                "title": "Dragon Tales: The Forest of Darkness S01E01",
+                "url": "https://archive.org/download/DragonTalesTVSeries/Dragon.Tales.S01E01.To.Fly.with.Dragons.-.The.Forest.of.Darkness.WEBRip.AAC2.0.x264-SA89.mp4",
+                "duration": 1496
+            },
+            {
+                "title": "Wild Kratts: Mom of a Croc S01E01",
+                "url": "https://archive.org/download/wild-kratts-season-1-s-01-e-01-mom-of-a-croc/Wild%20Kratts%20Season%201_S01E01_Mom%20of%20a%20Croc.ia.mp4",
+                "duration": 1591
+            },
+            {
+                "title": "Super Why! The Three Little Pigs",
+                "url": "https://archive.org/download/super-why-s-01-e-03-the-tortoise-and-the-hare/Super%20Why%21_S01E01_The%20Three%20Little%20Pigs.ia.mp4",
+                "duration": 1622
+            },
+            {
+                "title": "Cyberchase S01S01",
+                "url": "https://archive.org/download/CyberchaseS1S2/Season%2001/Cyberchase.S01E01.AMZN.WEB-DL.DD%2B2.0.H.264.mp4",
+                "duration": 1388
+            },
+            {
+                "title": "Big Comfy Couch: Pie in the Sky",
+                "url": "https://archive.org/download/the-big-comfy-couch/Season%201/The%20Big%20Comfy%20Couch%20S01E01%20-%20Pie%20in%20the%20Sky.mp4",
+                "duration": 1550
+            },
+            {
+                "title": "Wishbone: A Tail in Twain PT 1",
+                "url": "https://archive.org/download/wishbonefullseriesremastered/Season%201/Wishbone%20S01E01%20A%20Tail%20In%20Twain%2C%20Part%201%21.mp4",
+                "duration": 1616
+            },
+            {
+                "title": "wishbone: A Tail in Twain PT 2",
+                "url": "https://archive.org/download/wishbonefullseriesremastered/Season%201/Wishbone%20S01E02%20A%20Tail%20In%20Twain%2C%20Part%202%21.mp4",
+                "duration": 1616
+            }
+        ]
+    },
+    {
+        "number": 4,
+        "name": "WRESTLING",
         "description": "Classic Wrestling",
         "playlist": [
         {
@@ -105,11 +222,281 @@
                 "title": "ECW January 9th, 1996",
                 "url": "https://archive.org/download/wce96v3/02%20-%20January%209th.mp4",
                 "duration": 3320
+            },
+            {
+                "title": "ECW January 16th, 1996",
+                "url": "https://archive.org/download/wce96v3/03%20-%20January%2016th.mp4",
+                "duration": 3240
+            },
+            {
+                "title": "ECW January 23rd, 1996",
+                "url": "https://archive.org/download/wce96v3/04%20-%20January%2023rd.mp4",
+                "duration": 3118
+            },
+            {
+                "title": "ECW January 30th, 1996",
+                "url": "https://archive.org/download/wce96v3/05%20-%20January%2030th.mp4",
+                "duration": 3030
+            },
+            {
+                "title": "ECW February 6th, 1996",
+                "url": "https://archive.org/download/wce96v3/06%20-%20February%206th.mp4",
+                "duration": 3041
+            },
+            {
+                "title": "ECW February 13th, 1996",
+                "url": "https://archive.org/download/wce96v3/07%20-%20February%2013th.mp4",
+                "duration": 3222
+            },
+            {
+                "title": "ECW February 20th, 1996",
+                "url": "https://archive.org/download/wce96v3/08%20-%20February%2020th.mp4",
+                "duration": 3266
+            },
+            {
+                "title": "ECW February 27th, 1996",
+                "url": "https://archive.org/download/wce96v3/09%20-%20February%2027th.mp4",
+                "duration": 3053
+            },
+            {
+                "title": "ECW March 5th, 1996",
+                "url": "https://archive.org/download/wce96v3/10%20-%20March%205th%201996.mp4",
+                "duration": 3024
+            },
+            {
+                "title": "ECW March 12th, 1996",
+                "url": "https://archive.org/download/wce96v3/11%20-%20March%2012th.mp4",
+                "duration": 3207
+            },
+            {
+                "title": "ECW March 19th, 1996",
+                "url": "https://archive.org/download/wce96v3/12%20-%20March%2019th.mp4",
+                "duration": 3358
+            },
+            {
+                "title": "ECW March 26th, 1996",
+                "url": "https://archive.org/download/wce96v3/13%20-%20March%2026th.mp4",
+                "duration": 3291
+            },
+            {
+                "title": "ECW April 2nd, 1996",
+                "url": "https://archive.org/download/wce96v3/14%20-%20April%202nd.mp4",
+                "duration": 3236
+            },
+            {
+                "title": "ECW April 9th, 1996",
+                "url": "https://archive.org/download/wce96v3/15%20-%20April%209th.mp4",
+                "duration": 3299
+            },
+            {
+                "title": "ECW April 16th, 1996",
+                "url": "https://archive.org/download/wce96v3/16%20-%20April%2016th.mp4",
+                "duration": 3239
+            },
+            {
+                "title": "ECW April 23rd, 1996",
+                "url": "https://archive.org/download/wce96v3/17%20-%20April%2023rd.mp4",
+                "duration": 3267
+            },
+            {
+                "title": "ECW April 30th, 1996",
+                "url": "https://archive.org/download/wce96v3/18%20-%20April%2030th.mp4",
+                "duration": 3174
+            },
+            {
+                "title": "ECW May 7th, 1996",
+                "url": "https://archive.org/download/wce96v3/19%20-%20May%207th.mp4",
+                "duration": 3147
+            },
+            {
+                "title": "ECW May 14th, 1996",
+                "url": "https://archive.org/download/wce96v3/20%20-%20May%2014th.mp4",
+                "duration": 3326
+            },
+            {
+                "title": "ECW May 21st, 1996",
+                "url": "https://archive.org/download/wce96v3/21%20-%20May%2021st.mp4",
+                "duration": 3269
+            },
+            {
+                "title": "ECW May 28th, 1996",
+                "url": "https://archive.org/download/wce96v3/22%20-%20May%2028th.mp4",
+                "duration": 3084
+            },
+            {
+                "title": "ECW June 4th, 1996",
+                "url": "https://archive.org/download/wce96v3/23%20-%20June%204th.mp4",
+                "duration": 3024
+            },
+            {
+                "title": "ECW June 11th, 1996",
+                "url": "https://archive.org/download/wce96v3/24%20-%20June%2011th.mp4",
+                "duration": 3163
+            },
+            {
+                "title": "ECW June 17th, 1996",
+                "url": "https://archive.org/download/wce96v3/25%20-%20June%2017th.mp4",
+                "duration": 3238
+            },
+            {
+                "title": "ECW June 25th, 1996",
+                "url": "https://archive.org/download/wce96v3/26%20-%20June%2025th.mp4",
+                "duration": 3267
+            },
+            {
+                "title": "ECW July 2nd, 1996",
+                "url": "https://archive.org/download/wce96v3/27%20-%20July%202nd.mp4",
+                "duration": 3093
+            },
+            {
+                "title": "ECW July 9th, 1996",
+                "url": "https://archive.org/download/wce96v3/28%20-%20July%209th.mp4",
+                "duration": 3268
+            },
+            {
+                "title": "ECW July 16th, 1996",
+                "url": "https://archive.org/download/wce96v3/29%20-%20July%2016th.mp4",
+                "duration": 3208
+            },
+            {
+                "title": "ECW July 23rd, 1996",
+                "url": "https://archive.org/download/wce96v3/30%20-%20July%2023rd.mp4",
+                "duration": 3300
+            },
+            {
+                "title": "ECW July 30th, 1996",
+                "url": "https://archive.org/download/wce96v3/30%20-%20July%2023rd.mp4",
+                "duration": 3090
+            },
+            {
+                "title": "ECW August 6th, 1996",
+                "url": "https://archive.org/download/wce96v3/32%20-%20August%206th.mp4",
+                "duration": 3111
+            },
+            {
+                "title": "ECW August 13th, 1996",
+                "url": "https://archive.org/download/wce96v3/33%20-%20August%2013th.mp4",
+                "duration": 2916
+            },
+            {
+                "title": "ECW August 20th, 1996",
+                "url": "https://archive.org/download/wce96v3/34%20-%20August%2020th.mp4",
+                "duration": 3271
+            },
+            {
+                "title": "ECW August 27th, 1996",
+                "url": "https://archive.org/download/wce96v3/35%20-%20August%2027th.mp4",
+                "duration": 3089
+            },
+            {
+                "title": "ECW September 3rd, 1996",
+                "url": "https://archive.org/download/wce96v3/36%20-%20September%203rd.mp4",
+                "duration": 3143
+            },
+            {
+                "title": "ECW September 10th, 1996",
+                "url": "https://archive.org/download/wce96v3/37%20-%20September%2010th.mp4",
+                "duration": 3269
+            },
+            {
+                "title": "ECW September 17th, 1996",
+                "url": "https://archive.org/download/wce96v3/38%20-%20September%2017th.mp4",
+                "duration": 3452
+            },
+            {
+                "title": "ECW September 24th, 1996",
+                "url": "https://archive.org/download/wce96v3/39%20-%20September%2024th.mp4",
+                "duration": 3446
+            },
+            {
+                "title": "ECW October 1st, 1996",
+                "url": "https://archive.org/download/wce96v3/40%20-%20October%201st.mp4",
+                "duration": 3178
+            },
+            {
+                "title": "ECW October 8th, 1996",
+                "url": "https://archive.org/download/wce96v3/41%20-%20October%208th.mp4",
+                "duration": 3321
+            },
+            {
+                "title": "ECW October 15th, 1996",
+                "url": "https://archive.org/download/wce96v3/42%20-%20October%2015th.mp4",
+                "duration": 3296
+            },
+            {
+                "title": "ECW October 22nd, 1996",
+                "url": "https://archive.org/download/wce96v3/43%20-%20October%2022nd.mp4",
+                "duration": 3324
+            },
+            {
+                "title": "ECW October 29th, 1996",
+                "url": "https://archive.org/download/wce96v3/44%20-%20October%2029th.mp4",
+                "duration": 3359
+            },
+            {
+                "title": "ECW November 5th, 1996",
+                "url": "https://archive.org/download/wce96v3/45%20-%20November%205th.mp4",
+                "duration": 3414
+            },
+            {
+                "title": "ECW November 12th, 1996",
+                "url": "https://archive.org/download/wce96v3/46%20-%20November%2012th.mp4",
+                "duration": 3454
+            },
+            {
+                "title": "ECW November 19th, 1996",
+                "url": "https://archive.org/download/wce96v3/47%20-%20November%2019th.mp4",
+                "duration": 3268
+            },
+            {
+                "title": "ECW November 26th, 1996",
+                "url": "https://archive.org/download/wce96v3/48%20-%20November%2026th.mp4",
+                "duration": 3419
+            },
+            {
+                "title": "ECW December 3rd, 1996",
+                "url": "https://archive.org/download/wce96v3/49%20-%20December%203rd.mp4",
+                "duration": 3358
+            },
+            {
+                "title": "ECW December 10th, 1996",
+                "url": "https://archive.org/download/wce96v3/50%20-%20December%2010th.mp4",
+                "duration": 3414
+            },
+            {
+                "title": "ECW December 17th, 1996",
+                "url": "https://archive.org/download/wce96v3/51%20-%20December%2017th.mp4",
+                "duration": 3450
+            },
+            {
+                "title": "ECW December 25th, 1996",
+                "url": "https://archive.org/download/wce96v3/52%20-%20December%2025th.mp4",
+                "duration": 3360
+            },
+            {
+                "title": "ECW World Title Tournament",
+                "url": "https://archive.org/download/ecw-world-title-tournament/ECW%20World%20Title%20Tournament.ia.mp4",
+                "duration": 4581
+            },
+            {
+                "title": "Anarchy Rulz 2000",
+                "url": "https://archive.org/download/ecw.2000.10.01.anarchy.rulz.igdown.cc/anarchy-rulz-october-1-2000-freedownloadvideo.net.mp4",
+                "duration": 9300
+            },
+            {
+                "title": "ECW Living Dangerously 1998",
+                "url": "https://archive.org/download/ecw-living-dangerously-1998-1998/ECW%20Living%20Dangerously%201998%20%281998%29.ia.mp4",
+                "duration": 10851
+            },
+            {
+                "title": "ECW One Night Stand 2005",
+                "url": "ECW_One_Night_Stand_2005_HD.ia.mp4",
+                "duration": 9158
             }
         ]
     },
     {
-        "number": 4,
+        "number": 5,
         "name": "NATURE",
         "description": "Wildlife & Nature",
         "playlist": [
@@ -127,11 +514,56 @@
                 "title": "Sled Dogs: An Alaskan Epic",
                 "url": "https://archive.org/download/SledDogsAnAlaskanEpic/Nature.S18E04.Sled.Dogs.An.Alaskan.Epic.1999.DVDRip.DD2.0.x264-astro.mp4",
                 "duration": 3242
+            },
+            {
+                "title": "Hot Springs for Snow Monkeys",
+                "url": "https://archive.org/download/pbs-nature_202512/Hot%20Springs%20for%20Snow%20Monkeys%20Full%20Episode%20_%20PBS%20Nature%20HD.mp4",
+                "duration": 4528
+            },
+            {
+                "title": "Hummingbirds: Magic in the Air",
+                "url": "https://archive.org/download/pbs-nature_202512/Hummingbirds%20Magic%20in%20the%20Air%20Full%20Episode%20_%20PBS%20Nature%20HD.mp4",
+                "duration": 4541
+            },
+            {
+                "title": "Invasion of the Killer Whales",
+                "url": "https://archive.org/download/pbs-nature_202512/Invasion%20Of%20The%20Killer%20Whales%20Full%20Episode%20_%20PBS%20Nature%20HD.mp4",
+                "duration": 4528
+            },
+            {
+                "title": "The Grizzlies",
+                "url": "https://archive.org/download/national-geographic-the-grizzlies-1987/TheGrizzlies.mp4",
+                "duration": 3525
+            },
+            {
+                "title": "Prehistoric Predators: Saber Tooth Cat",
+                "url": "https://archive.org/download/PrehistoricPredators/Prehistoric%20Predators%20-%20Ep%201%20Saber%20Tooth%20Cat%20%5B1080%5D.ia.mp4",
+                "duration": 2807
+            },
+            {
+                "title": "Baby Animals: The Magic of Baby Animals",
+                "url": "https://archive.org/download/baby-animals-the-magic-of-baby-animals/Baby%20Animals%20-%20The%20Magic%20of%20Baby%20Animals.ia.mp4",
+                "duration": 3008
+            },
+            {
+                "title": "Untouched Wilderness in America's Northernmost National Park: Gates of the Arctic",
+                "url": "https://archive.org/download/youtube-nImK2qsYoFM/nImK2qsYoFM.mp4",
+                "duration": 2886
+            },
+            {
+                "title": "Jungle Eagle",
+                "url": "https://archive.org/download/pbs-nature_202512/Jungle%20Eagle%20Full%20Episode%20_%20PBS%20Nature%20HD.mp4",
+                "duration": 4540
+            },
+            {
+                "title": "Prehistoric Predators: Dire Wolf",
+                "url": "https://archive.org/download/PrehistoricPredators/Prehistoric%20Predators%20-%20Ep%202%20Dire%20Wolf%20%5B1080%5D.ia.mp4",
+                "duration": 2808
             }
         ]
     },
     {
-        "number": 5,
+        "number": 6,
         "name": "THE PRICE IS RIGHT",
         "description": "Classic Bob Barker The Price is Right",
         "playlist": [
@@ -144,6 +576,390 @@
                 "title": "December 29th, 1982",
                 "url": "https://archive.org/download/tpir-4733d-gsn/tpir-4733d.mp4",
                 "duration": 3689
+            }
+        ]
+    },
+    {
+        "number": 7,
+        "name": "KIDS MOVIES",
+        "description": "Classic Disney VHS movies.",
+        "playlist": [
+            {
+                "title": "101 Dalmations (1992)",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/101%20Dalmatians%20%281992%20VHS%29.ia.mp4",
+                "duration": 5059
+            },
+            {
+                "title": "A Goofy Movie",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/A%20Goofy%20Movie%20%28Walt%20Disney%20Gold%20Classic%20Collection%29%20%282000%20DVD%29.mp4",
+                "duration": 4662
+            },
+            {
+                "title": "Aladdin",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Aladdin%20%282015%20DVD%29.ia.mp4",
+                "duration": 5790
+            },
+            {
+                "title": "An American Tail: Fievel Goes West",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/An%20American%20Tail%20Fievel%20Goes%20West%20%282003%20DVD%29.ia.mp4",
+                "duration": 4648
+            },
+            {
+                "title": "Bambi",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Bambi%20%281989%20VHS%29.mp4",
+                "duration": 4329
+            },
+            {
+                "title": "Cats Don't Dance",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Cats%20Don%27t%20Dance%20%281997%20VHS%29.mp4",
+                "duration": 5404
+            },
+            {
+                "title": "Robin Hood",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Robin%20Hood%20%281991%20VHS%29.ia.mp4",
+                "duration": 5115
+            },
+            {
+                "title": "The Little Mermaid",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/The%20Little%20Mermaid%20%281998%20VHS%29.ia.mp4",
+                "duration": 5543
+            },
+            {
+                "title": "The Powerpuff Girls Movie",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/The%20Powerpuff%20Girls%20Movie%20%282002%20VHS%29.mp4",
+                "duration": 5118
+            },
+            {
+                "title": "Toy Story",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Toy%20Story%20%281995%29.mp4",
+                "duration": 4863
+            },
+            {
+                "title": "Toy Story 2",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Toy%20Story%202%20%282000%20DVD%29.ia.mp4",
+                "duration": 5545
+            },
+            {
+                "title": "Toy Story 3",
+                "url": "https://archive.org/download/101-dalmatians-1992-vhs-french-canadian-copy_202301/Toy%20Story%203%20%282010%29.mp4",
+                "duration": 6159
+            },
+            {
+                "title": "Mulan",
+                "url": "https://archive.org/download/mulan-1999-vhs_202503/Mulan%20%281999%20VHS%29.ia.mp4",
+                "duration": 5789
+            },
+            {
+                "title": "Mrs. Doubtfire",
+                "url": "https://archive.org/download/c45b4ac33d169f94d53ef02d5a613c4301b476eb47752f4056e9821db6231a2721caae849514723e/MRS....%20DOUBTFIRE..%20FULL%20MOVIE..%20HD.mp4",
+                "duration": 7511
+            },
+            {
+                "title": "The Hunchback of Notre Dame",
+                "url": "https://archive.org/download/the-hunchback-of-notre-dame-full-movie-1996-1080p/The.Hunchback.Of.Notre.Dame.1996.REPACK.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
+                "duration": 5449
+            },
+            {
+                "title": "The Fox and the Hound",
+                "url": "https://archive.org/download/the-fox-and-he-hound-1994-vhs/The%20Fox%20and%20he%20Hound%20%281994%20VHS%29.mp4",
+                "duration": 5185
+            },
+            {
+                "title": "Cinderella",
+                "url": "https://archive.org/download/cinderella-1950_202404/Cinderella%20%281950%29.ia.mp4",
+                "duration": 4462
+            },
+            {
+                "title": "Oliver and Company",
+                "url": "https://archive.org/download/oliver-company-2002-thx-vhs/Oliver%20%26%20Company%20%282002%20THX%20VHS%29.ia.mp4",
+                "duration": 4796
+            },
+            {
+                "title": "An Extremely Goofy Movie",
+                "url": "https://archive.org/download/an-extremely-goofy-movie/2021-01-29_16-23-30.mp4",
+                "duration": 4743
+            },
+            {
+                "title": "Pocahontas",
+                "url": "https://archive.org/download/pocahontas-1996-vhs_20250418/Pocahontas%20%281996%20VHS%29.ia.mp4",
+                "duration": 5400
+            },
+            {
+                "title": "The Rescuers Down Under",
+                "url": "https://archive.org/download/the-rescuers-down-under-1991-vhs-version-2/The%20Rescuers%20Down%20Under%20%281991%20VHS%29%20%28Version%202%29.ia.mp4",
+                "duration": 4724
+            },
+            {
+                "title": "Disney's Dinosaur 2001",
+                "url": "https://archive.org/download/dinosaur-2001-dvd/Dinosaur%20%282001%20DVD%29.ia.mp4",
+                "duration": 5375
+            }
+        ]
+    },
+    {
+        "number": 7,
+        "name": "BLUEY",
+        "description": "Bluey episodes",
+        "playlist": [
+            {
+                "title": "Bluey - The Magic Xylophone",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E01%20The%20Magic%20Xylophone.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Hospital",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E02%20The%20Hospital.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Keepy Uppy",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E03%20Keepy%20Uppy.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Daddy Robot",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E04%20Daddy%20Robot.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Shadowlands",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E05%20Shadowlands.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Weekend",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E06%20The%20Weekend.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - BBQ",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E07%20BBQ.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Fruitbat",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E08%20Fruitbat.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Horsey Ride",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E09%20Horsey%20Ride.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Hotel",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E10%20Hotel.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Bike",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E11%20Bike.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Bob Bilby",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E12%20Bob%20Bilby.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Spy Game",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E13%20Spy%20Game.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Takeaway",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E14%20Takeaway.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Butterflies",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E15%20Butterflies.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Yoga Ball",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E16%20Yoga%20Ball.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Calypso",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E17%20Calypso.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Doctor",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E18%20The%20Doctor.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Claw",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E19%20The%20Claw.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Blue Mountains",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E20%20Blue%20Mountains.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Markets",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E20%20Markets%20%28I%20MISSED%20THIS%20EP%20AAAAAAAAAAAAAA%29.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Pool",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E21%20The%20Pool.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Shops",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E23%20Shops.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Wagon Ride",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E24%20Wagon%20Ride.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Taxi",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E25%20Taxi.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Beach",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E26%20The%20Beach.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Pirates",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E27%20Pirates.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Grannies",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E28%20Grannies.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Creek",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E29%20The%20Creek.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Fairies",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E30%20Fairies.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Work",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E31%20Work.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Bumpy and the Wise Old Wolfhound",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E32%20Bumpy%20and%20the%20Wise%20Old%20Wolfhound.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Trampoline",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E33%20Trampoline.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Dump",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E34%20The%20Dump.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Zoo",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E35%20Zoo.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Backpackers",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E36%20Backpackers.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Adventure",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E37%20The%20Adventure.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Copycat",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E38%20Copycat.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - The Sleepover",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E39%20The%20Sleepover.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Early Baby",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E40%20Early%20Baby.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Mums and Dads",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E41%20Mums%20and%20Dads.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Hide and Seek",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E42%20Hide%20and%20Seek.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Camping",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E43%20Camping.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Mount Mumandad",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E44%20Mount%20Mumandad.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Kids",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E45%20Kids.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Chickenrat",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E46%20Chickenrat.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Neighbours",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E47%20Neighbours.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Teasing",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E48%20Teasing.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Asparagus",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E49%20Asparagus.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Shaun",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E50%20Shaun.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Daddy Putdown",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E51%20Daddy%20Putdown.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Bluey - Verandah Santa",
+                "url": "https://archive.org/download/blueyseasonone_202305/S01E52%20Verandah%20Santa.mp4",
+                "duration": 420
             }
         ]
     }

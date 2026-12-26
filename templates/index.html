@@ -1,36 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device=width, initial-scale=1.0">
-        <title>Flashback TV</title>
-        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-    </head>
-    <body>
-        <div class="tv-container">
-            <video id="tv-player" controls autoplay muted playsinline></video>
-            <div class="channel-osd" id="channel-osd">CH 2 - CARTOONS</div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashback TV</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <div class="retro-tv-badge">📺</div>
+            <h1 class="splash-title">FlashbackTV</h1>
+            <p class="splash-subtitle">Cable TV, the way you remember it.</p>
+            <button id="tune-in-btn" class="tune-in-btn">CLICK OR PRESS ANY KEY TO TUNE IN</button>
+            <p class="splash-desc">Classic TV on a 24/7 simulated broadcast schedule.</p>
+            <p class="splash-shortcuts">
+                Arrows = channels &middot; Enter = guide &middot; 0-9 = go to &middot; F = fullscreen &middot; M = mute &middot; A = 4:3
+            </p>
+        </div>
+    </div>
+
+    <div id="tv-container" class="tv-container">
+        <video id="tv-player" playsinline></video>
+        <div id="channel-osd" class="channel-osd">CH 2 &middot; LOONEY TUNES</div>
+
+        <div id="mini-bar" class="mini-bar">
+            <span id="mini-now-title">LOADING BROADCAST...</span>
+            <button id="open-guide-btn" class="dock-btn">GUIDE (ENTER)</button>
+        </div>
+    </div>
+
+    <div id="guide-overlay" class="guide-overlay hidden">
+        <div class="guide-header">
+            <span class="guide-brand">FLASHBACKTV GUIDE</span>
+            <span id="clock" class="guide-clock">FRI, 12/25 2:09P</span>
         </div>
 
-        <div class="remote-bar">
-            <button id="prev-btn">▼ CH DOWN</button>
-            <div class="now-info">
-                <span id="now-title">LOADING BROADCAST...</span>
-                <small id="up-next-title"></small>
+        <div id="guide-list" class="guide-list">
             </div>
-            <button id="next-btn">▲ CH UP</button>
+
+        <div class="remote-dock">
+            <div class="dock-row">
+                <button id="prev-btn" class="dock-btn">CH ▼</button>
+                <span id="dock-channel-label" class="dock-channel-label">2 LOONEY TUNES</span>
+                <button id="next-btn" class="dock-btn">CH ▲</button>
+                <button id="close-guide-btn" class="dock-btn">CLOSE GUIDE</button>
+                <div class="volume-control">
+                    <button id="mute-btn" class="dock-btn icon-btn" title="Mute (M)">🔊</button>
+                    <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="1">
+                </div>
+            </div>
+            <div class="dock-row">
+                <button id="aspect-btn" class="dock-btn">4:3</button>
+                <button id="fullscreen-btn" class="dock-btn">FULLSCREEN</button>
+            </div>
         </div>
+    </div>
 
-        <div class="guide-box">
-            <div class="guide-header">
-                <span>FLASHBACK TV CABLE GUIDE</span>
-                <span id="clock">12:00 PM</span>
-            </div>
-            <div id="guide-list" class="guide-list">
-
-            </div>
-        </div>
-
-        <script src="{{url_for('static', filename='guide.js') }}"></script>
-    </body>
+    <script src="{{ url_for('static', filename='guide.js') }}"></script>
+</body>
 </html>
