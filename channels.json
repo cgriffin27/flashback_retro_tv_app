@@ -5,119 +5,259 @@
         "description": "Saturday morning classics & vintage ads",
         "playlist": [
             {
-                "title":"Looney Tunes: Carrot Rabbit",
-                "url":"https://www.supercartoons.net/looney-tunes/14-carrot-rabbit.mp4",
+                "title":"Ballot Box Bunny",
+                "url":"https://archive.org/download/bugs-bunny/Ballot%20Box%20Bunny.mp4",
+                "duration": 458
+            },
+            {
+                "title": "14-Carrot Rabbit",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-14-Carrot-Rabbit.mp4",
                 "duration": 434
             },
             {
-                "title": "Looney Tunes: Ring Wing-Ding",
-                "url": "https://www.supercartoons.net/looney-tunes/3-ring-wing-ding.mp4",
-                "duration": 376
+                "title": "A Hare Grows in Manhattan",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-A-Hare-Grows-in-Manhattan.mp4",
+                "duration": 506
             },
             {
-                "title": "Looney Tunes: Ball Bunny",
-                "url": "https://www.supercartoons.net/looney-tunes/8-ball-bunny.mp4",
-                "duration": 430
+                "title": "A Star is Bored",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-A-Star-Is-Bored.mp4",
+                "duration": 433
             },
             {
-                "title": "A-Haunting We Will Go",
-                "url": "https://www.supercartoons.net/looney-tunes/a-haunting-we-will-go.mp4",
-                "duration": 381
+                "title": "A Wild Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-A-Wild-Hare.mp4",
+                "duration": 497
             },
             {
-                "title": "A-Lad-in His Lamp",
-                "url": "https://www.supercartoons.net/looney-tunes/a-lad-in-his-lamp.mp4",
-                "duration": 439
+                "title": "Backwoods Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Backwoods-Bunny.mp4",
+                "duration": 384
             },
             {
-                "title": "The Abominable Snow Rabbit",
-                "url": "https://www.supercartoons.net/looney-tunes/the-abominable-snow-rabbit.mp4",
-                "duration": 365
-            },
-            {
-                "title": "Acrobatty Bunny",
-                "url": "https://www.supercartoons.net/looney-tunes/acrobatty-bunny.mp4",
+                "title": "Acro-batty Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Acrobatty-Bunny.mp4",
                 "duration": 467
             },
             {
-                "title": "Adventures of the Road-Runner",
-                "url": "https://www.supercartoons.net/looney-tunes/adventures-of-the-road-runner.mp4",
-                "duration": 1555
+                "title": "Baseball Bugs",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Baseball-Bugs.mp4",
+                "duration": 455
             },
             {
-                "title": "Ain't She Tweet",
-                "url": "https://www.supercartoons.net/looney-tunes/aint-she-tweet.mp4",
+                "title": "Bewitched Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bewitched-Bunny.mp4",
+                "duration": 420
+            },
+            {
+                "title": "Big House Bunny",
+                "url": "https://www.supercartoons.net/looney-tunes/aint-that-ducky.mp4",
                 "duration": 430
             },
             {
-                "title": "Ain't That Ducky",
-                "url": "https://www.supercartoons.net/looney-tunes/aint-that-ducky.mp4",
+                "title": "Bonanza Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bonanza-Bunny.mp4",
+                "duration": 388
+            },
+            {
+                "title": "Broom-Stick Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Broom-Stick-Bunny.mp4",
+                "duration": 431
+            },
+            {
+                "title": "Buccaneer Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Buccaneer-Bunny.mp4",
+                "duration": 450
+            },
+            {
+                "title": "Buckaroo Bugs",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Buckaroo-Bugs.mp4",
+                "duration": 524
+            },
+            {
+                "title": "Bugs Bonnets",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bugs-Bonnets.mp4",
+                "duration": 409
+            },
+            {
+                "title": "Bunny and the Three Bears",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bugs-Bunny-And-The-Three-Bears.mp4",
+                "duration": 432
+            },
+            {
+                "title": "Buuny Gets the Boid",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bugs-Bunny-Gets-the-Boid.mp4",
+                "duration": 445
+            },
+            {
+                "title": "Bunny Rides Again",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bugs-Bunny-Rides-Again.mp4",
+                "duration": 430
+            },
+            {
+                "title": "Bugs and Thugs",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bugs-and-Thugs.mp4",
+                "duration": 434
+            },
+            {
+                "title": "Bunker Hill Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Bunker-Hill-Bunny.mp4",
+                "duration": 440
+            },
+            {
+                "title": "Captain Hareblower",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Captain-Hareblower.mp44",
                 "duration": 417
             },
             {
-                "title": "All a Bir-r-r-d",
-                "url": "https://www.supercartoons.net/looney-tunes/all-a-bir-r-r-d.mp4",
-                "duration": 442
-            },
-            {
-                "title": "All Fowled Up",
-                "url": "https://www.supercartoons.net/looney-tunes/all-fowled-up.mp4",
-                "duration": 399
-            },
-            {
-                "title": "Along Came Daffy",
-                "url": "https://www.supercartoons.net/looney-tunes/along-came-daffy.mp4",
-                "duration": 414
-            },
-            {
-                "title": "Alpine Antics",
-                "url": "https://www.supercartoons.net/looney-tunes/alpine-antics.mp4",
+                "title": "Devil May Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Devil-May-Hare.mp4",
                 "duration": 415
             },
             {
-                "title": "Ant Pasted",
-                "url": "https://www.supercartoons.net/looney-tunes/ant-pasted.mp4",
-                "duration": 419
-            },
-            {
-                "title": "The Astroduck",
-                "url": "https://www.supercartoons.net/looney-tunes/the-astroduck.mp4",
-                "duration": 372
-            },
-            {
-                "title": "Baby Bottleneck",
-                "url": "https://www.supercartoons.net/looney-tunes/baby-bottleneck.mp4",
-                "duration": 424
-            },
-            {
-                "title": "Barbary-Coast Bunny",
-                "url": "https://www.supercartoons.net/looney-tunes/barbary-coast-bunny.mp4",
+                "title": "Duck Rabbit Duck",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Duck-Rabbit-Duck.mp4",
                 "duration": 412
             },
             {
-                "title": "Baseball Bugs",
-                "url": "https://www.supercartoons.net/looney-tunes/baseball-bugs.mp4",
+                "title": "Easter Yeggs",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Easter-Yeggs.mp4",
+                "duration": 439
+            },
+            {
+                "title": "Elmer's Pet Rabbit",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Elmers-Pet-Rabbit.mp4",
+                "duration": 465
+            },
+            {
+                "title": "Gorilla My Dreams",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Gorilla-My-Dreams.mp4",
+                "duration": 447
+            },
+            {
+                "title": "Hair Raising Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hair-Raising-Hare.mp4",
+                "duration": 461
+            },
+            {
+                "title": "Hare Brush",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Brush.mp4",
+                "duration": 444
+            },
+            {
+                "title": "Hare Do",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Do.mp4",
+                "duration": 454
+            },
+            {
+                "title": "Hare Force",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Force.mp4",
+                "duration": 429
+            },
+            {
+                "title": "Hare Lift",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Lift.mp4",
+                "duration": 431
+            },
+            {
+                "title": "Hare Remover",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Remover.mp4",
+                "duration": 449
+            },
+            {
+                "title": "Hare Ribbin",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Ribbin.mp4",
+                "duration": 464
+            },
+            {
+                "title": "Hare Tonic",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Tonic.mp4",
+                "duration": 500
+            },
+            {
+                "title": "Hare Trigger",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-Trigger.mp4",
+                "duration": 474
+            },
+            {
+                "title": "Hare-um Scare-um",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hare-um-Scare-um.mp4",
+                "duration": 490
+            },
+            {
+                "title": "Haredevil Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Haredevil-Hare.mp4",
+                "duration": 463
+            },
+            {
+                "title": "Hiawathas Rabbit Hunt",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hiawathas-Rabbit-Hunt.mp4",
+                "duration": 470
+            },
+            {
+                "title": "High-diving Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-High-Diving-Hare.mp4",
+                "duration": 454
+            },
+            {
+                "title": "His Hare-raising Tale",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-His-Hare-Raising-Tale.mp4",
+                "duration": 455
+            },
+            {
+                "title": "Hold the Lion Please",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hold-the-Lion-Please.mp4",
+                "duration": 506
+            },
+            {
+                "title": "Homeless Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Homeless-Hare.mp4",
+                "duration": 426
+            },
+            {
+                "title": "Hot-cross Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Hot-Cross-Bunny.mp4",
+                "duration": 431
+            },
+            {
+                "title": "Little Red Riding Rabbit",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Little-Red-Riding-Rabbit.mp4",
+                "duration": 426
+            },
+            {
+                "title": "Long-haired Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Long-Haired-Hare.mp4",
+                "duration": 456
+            },
+            {
+                "title": "Lumber Jack Rabbit",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Lumber-Jack-Rabbit.mp4",
+                "duration": 409
+            },
+            {
+                "title": "Mississippi Hare",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Mississippi-Hare.mp4",
                 "duration": 457
             },
             {
-                "title": "The Bashful Buzzard",
-                "url": "https://www.supercartoons.net/looney-tunes/the-bashful-buzzard.mp4",
-                "duration": 404
+                "title": "Mutiny on the Bunny",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Mutiny-On-The-Bunny.mp4",
+                "duration": 457
             },
             {
-                "title": "Baton Bunny",
-                "url": "https://www.supercartoons.net/looney-tunes/baton-bunny.mp4",
-                "duration": 386
+                "title": "My Bunny Lies Over the Sea",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-My-Bunny-Lies-Over-The-Sea.mp4",
+                "duration": 449
             },
             {
-                "title": "Bear Feat",
-                "url": "https://www.supercartoons.net/looney-tunes/bear-feat.mp4",
-                "duration": 413
+                "title": "Operation Rabbit",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Operation-Rabbit.mp4",
+                "duration": 441
             },
             {
-                "title": "A Bear for Punishment",
-                "url": "https://www.supercartoons.net/looney-tunes/a-bear-for-punishment.mp4",
-                "duration": 433
+                "title": "Prest-o Change-o",
+                "url": "https://archive.org/download/bugs-bunny/Looney-Tunes-Prest-O-Change-O.mp4",
+                "duration": 425
             }
         ]
     },
@@ -177,9 +317,105 @@
                 "duration": 1616
             },
             {
-                "title": "wishbone: A Tail in Twain PT 2",
+                "title": "Wishbone: A Tail in Twain PT 2",
                 "url": "https://archive.org/download/wishbonefullseriesremastered/Season%201/Wishbone%20S01E02%20A%20Tail%20In%20Twain%2C%20Part%202%21.mp4",
                 "duration": 1616
+            },
+            {
+                "title": "Arthur - Arthur's Eyes/Francine's Bad Hair Day",
+                "url": "https://archive.org/download/arthur-1996-complete_202203/Season%201/Arthur%20-%20S01E01-E02%20-%20Arthur%27s%20Eyes%20%2B%20Francine%27s%20Bad%20Hair%20Day%20SDTV.mp4",
+                "duration": 1590
+            },
+            {
+                "title": "Reading Rainbow - Tight Times",
+                "url": "https://archive.org/download/ReadingRainbowTVSeries/Reading.Rainbow.S01E01.Tight.Times.480p.AMZN.WEB-DL.DD.2.0.x264-RTN.mp4",
+                "duration": 1535
+            },
+            {
+                "title": "Zaboomafoo - The Nose Knows",
+                "url": "https://archive.org/download/zoboomafoo-season-1/Zoboomafoo.S01E01.The.Nose.Knows.HDTV-720p.ia.mp4",
+                "duration": 1674
+            },
+            {
+                "title": "Sesame Street - Baby Bear is Afraid of Bees",
+                "url": "https://archive.org/download/sesame-street-s-40-e-01-frankly-its-becoming-a-habitat/Sesame%20Street_S40E03_Baby%20Bear%20is%20Afraid%20of%20Bees.ia.mp4",
+                "duration": 3363
+            },
+            {
+                "title": "Curious George - George Flies a Kite; From Scratch",
+                "url": "https://archive.org/download/curiousgeorge-season-12-15/S01%20E01-Curious%20George%20Flies%20a%20Kite%3B%20From%20Scratch.mp4",
+                "duration": 1420
+            },
+            {
+                "title": "Cyberchase S01E02",
+                "url": "https://archive.org/download/CyberchaseS1S2/Season%2001/Cyberchase.S01E02.AMZN.WEB-DL.DD%2B2.0.H.264.mp4",
+                "duration": 1388
+            },
+            {
+                "title": "Super Why! Jack and the Beanstalk",
+                "url": "https://archive.org/download/super-why-s-01-e-03-the-tortoise-and-the-hare/Super%20Why%21_S01E02_Jack%20and%20the%20Beanstalk.ia.mp4",
+                "duration": 1562
+            },
+            {
+                "title": "Clifford the Big Red Dog S01E0102",
+                "url": "https://archive.org/download/CliffordTheBigRedDogTVSeries/Clifford.The.Big.Red.Dog.S01E01E02.AMZN.WEB-DL.DDP2.0.H.264-QOQ.mp4",
+                "duration": 1575
+            },
+            {
+                "title": "Sesame Street - Wild Nature Survivor Guy",
+                "url": "https://archive.org/download/sesame-street-s-40-e-01-frankly-its-becoming-a-habitat/Sesame%20Street_S40E04_Wild%20Nature%20Survivor%20Guy.ia.mp4",
+                "duration": 3363
+            },
+            {
+                "title": "Reading Rainbow - Miss Nelson is Back",
+                "url": "https://archive.org/download/ReadingRainbowTVSeries/Reading.Rainbow.S01E02.Miss.Nelson.is.Back.480p.AMZN.WEB-DL.DD.2.0.x264-RTN.mp4",
+                "duration": 1704
+            },
+            {
+                "title": "Nature Cat - The Legend of Cowboy Kitty/The Corn Conundrum",
+                "url": "https://archive.org/download/NCTVSeries20152024/Nature.Cat.S05E01-02.The.Legend.of.Cowboy.Kitty.The.Corn.Conundrum.1080p.PBSK.WEB-DL.AAC.2.0.H.264-4f8c4100292.mp4",
+                "duration": 1511
+            },
+            {
+                "title": "Caillou - Big Brother Caillou",
+                "url": "https://archive.org/download/caillou-tv-series/Season%201%20-%20Big%20Brother%20Caillou.ia.mp4",
+                "duration": 302
+            },
+            {
+                "title": "Caillou - Caillou Flies on a Plane",
+                "url": "https://archive.org/download/caillou-tv-series/Season%201%20-%20Caillou%20Flies%20On%20A%20Plane.mp4",
+                "duration": 302
+            },
+            {
+                "title": "The Berenstain Bears - Trouble at School",
+                "url": "https://archive.org/download/the-berenstain-bears-2003-1080p-hd/The.Berenstain.Bears.%282003%29.S01E01.Trouble.at.School.AAC2.0.1080p.WEBRip.x265-PoF.mp4",
+                "duration": 812
+            },
+            {
+                "title": "Wild Kratts - Whale of a Squid",
+                "url": "https://archive.org/download/wild-kratts-s-06-e-10-45-minutes-amazin-amazon-adventure/Wild%20Kratts%20-%20S01E02%20-%20Whale%20of%20a%20Squid.ia.mp4",
+                "duration": 1591
+            },
+            {
+                "title": "Clifford the Big Red Dog S01E0304",
+                "url": "https://archive.org/download/CliffordTheBigRedDogTVSeries/Clifford.The.Big.Red.Dog.S01E03E04.AMZN.WEB-DL.DDP2.0.H.264-QOQ.mp4",
+                "duration": 1575
+
+            },
+            {
+                "title": "Reading Rainbow - Bea and Mr. Jones",
+                "url": "https://archive.org/download/ReadingRainbowTVSeries/Reading.Rainbow.S01E03.Bea.and.Mr.Jones.480p.AMZN.WEB-DL.DD.2.0.x264-RTN.mp4",
+                "duration": 1678
+            },
+            {
+                "title": "Sesame Street - Abby Makes the Seasons Change",
+                "url": "https://archive.org/download/sesame-street-s-40-e-01-frankly-its-becoming-a-habitat/Sesame%20Street_S40E05_Abby%20Makes%20the%20Seasons%20Change.ia.mp4",
+                "duration": 3372
+            },
+            {
+                "title": "Caillou - Caillou Gets Dressed",
+                "url": "https://archive.org/download/caillou-tv-series/Season%201%20-%20Caillou%20Gets%20Dressed.mp4",
+                "duration": 302
             }
         ]
     },
@@ -559,6 +795,31 @@
                 "title": "Prehistoric Predators: Dire Wolf",
                 "url": "https://archive.org/download/PrehistoricPredators/Prehistoric%20Predators%20-%20Ep%202%20Dire%20Wolf%20%5B1080%5D.ia.mp4",
                 "duration": 2808
+            },
+            {
+                "title": "Wild Wolves with David Attenborough",
+                "url": "https://archive.org/download/nova-s24e16-wild-wolves-with-david-attenborough-1997-vhsrf/NOVA.S24E16.Wild.Wolves.with.David.Attenborough.1997.x264.AAC.VHSrf-SkinnyV.mp4",
+                "duration": 3406
+            },
+            {
+                "title": "Battle of the Leaves",
+                "url": "https://archive.org/download/pbs-nature-season-04-1985/Nature.S04E02.Battle.of.the.Leaves.1985.TVRip.DD2.0.x264-thisoldvideo.mp4",
+                "duration": 3355
+            },
+            {
+                "title": "The Gathering of Storms",
+                "url": "https://archive.org/download/pbs-nature_202512/PBS%20Nature%20The%20Gathering%20of%20Swarms.mp4",
+                "duration": 3178
+            },
+            {
+                "title": "Prehistoric Predators - Bear",
+                "url": "https://archive.org/download/PrehistoricPredators/Prehistoric%20Predators%20-%20Ep%203%20Bear%20%5B366%5D.ia.mp4",
+                "duration": 2669
+            },
+            {
+                "title": "Nature's Fury - Storm of the Century",
+                "url": "https://archive.org/download/natures-fury-storm-of-the-century/Nature%27s%20Fury%20Storm%20Of%20The%20Century.mp4",
+                "duration": 5421
             }
         ]
     },
@@ -568,9 +829,84 @@
         "description": "Classic Bob Barker The Price is Right",
         "playlist": [
             {
+                "title": "September 14th, 1982",
+                "url": "https://archive.org/download/tpir-4582d/tpir-4582d.mp4",
+                "duration": 3607
+            },
+            {
                 "title": "September 18th, 1982",
                 "url": "https://archive.org/download/tpir-4584d/tpir-4584d.mp4",
                 "duration": 3607
+            },
+            {
+                "title": "Semptember 24th, 1982",
+                "url": "https://archive.org/download/tpir-4595d/tpir-4595d.mp4",
+                "duration": 3599
+            },
+            {
+                "title": "October 1st, 1982",
+                "url": "https://archive.org/download/tpir-4605d/tpir-4605d.mp4",
+                "duration": 3604
+            },
+            {
+                "title": "October 4th, 1982",
+                "url": "https://archive.org/download/tpir-4611d/tpir-4611d.mp4",
+                "duration": 3601
+            },
+            {
+                "title": "October 11th, 1982",
+                "url": "https://archive.org/download/tpir-4621d/Episode%204621%20%5B62a91b63cb032400134f9f8a%5D.mp4",
+                "duration": 2558
+            },
+            {
+                "title": "October 14th, 1982",
+                "url": "https://archive.org/download/tpir-4624d_202204/tpir-4624d.mp4",
+                "duration": 3599
+            },
+            {
+                "title": "October 18th, 1982",
+                "url": "https://archive.org/download/tpir-4631d_202204/tpir-4631d.mp4",
+                "duration": 3604
+            },
+            {
+                "title": "October 22nd, 1982",
+                "url": "https://archive.org/download/tpir-4635d/The%20Price%20is%20Right%20%28....ia.mp4",
+                "duration": 2775
+            },
+            {
+                "title": "November 1st, 1982",
+                "url": "https://archive.org/download/tpir-4651d/tpir-4651d.mp4",
+                "duration": 3598
+            },
+            {
+                "title": "November 2nd, 1982",
+                "url": "https://archive.org/download/tpir-4652d/tpir-4652d.mp4",
+                "duration": 3613
+            },
+            {
+                "title": "November 3rd, 1982",
+                "url": "https://archive.org/download/tpir-4653d/tpir-4653d.mp4",
+                "duration": 3602
+            },
+            {
+                "title": "November 29th, 1982",
+                "url": "https://archive.org/download/tpir-4691d-hq/tpir-4691d-hq.mp4",
+                "duration": 3610
+            },
+            {
+                "title": "November 30th, 1982",
+                "url": "https://archive.org/download/tpir-4692d-hq/tpir-4692d-hq.mp4",
+                "duration": 3610
+            },
+            {
+                "title": "December 10th, 1982",
+                "url": "https://archive.org/download/tpir-4705d/tpir-4705d.ia.mp4",
+                "duration": 3600
+            },
+            {
+                "title": "December 16th, 1982",
+                "url": "https://archive.org/download/tpir-4714d_202204/tpir-4714d.mp4",
+                "duration": 3600
             },
             {
                 "title": "December 29th, 1982",
@@ -655,11 +991,6 @@
                 "duration": 7511
             },
             {
-                "title": "The Hunchback of Notre Dame",
-                "url": "https://archive.org/download/the-hunchback-of-notre-dame-full-movie-1996-1080p/The.Hunchback.Of.Notre.Dame.1996.REPACK.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
-                "duration": 5449
-            },
-            {
                 "title": "The Fox and the Hound",
                 "url": "https://archive.org/download/the-fox-and-he-hound-1994-vhs/The%20Fox%20and%20he%20Hound%20%281994%20VHS%29.mp4",
                 "duration": 5185
@@ -693,11 +1024,61 @@
                 "title": "Disney's Dinosaur 2001",
                 "url": "https://archive.org/download/dinosaur-2001-dvd/Dinosaur%20%282001%20DVD%29.ia.mp4",
                 "duration": 5375
+            },
+            {
+                "title": "Meet the Robinsons",
+                "url": "https://archive.org/download/meet-the-robinsons-2007-1080p-blu-ray-yts.-mx/Meet%20The%20Robinsons%20%282007%29%20%5B1080p%5D/Meet.The.Robinsons.2007.1080p.BRrip.x264.YIFY.mp4",
+                "duration": 5670
+            },
+            {
+                "title": "James and the Giant Peach",
+                "url": "https://archive.org/download/james-and-the-giant-peach-1996-vhs_202505/James%20and%20the%20Giant%20Peach%20%281996%20VHS%29.ia.mp4",
+                "duration": 5203
+            },
+            {
+                "title": "George of the Jungle",
+                "url": "https://archive.org/download/disneys-george-of-the-jungle-vhs-1997/Disney%27s%20George%20Of%20The%20Jungle%20VHS%201997.ia.mp4",
+                "duration": 5929
+            },
+            {
+                "title": "Mary Poppins",
+                "url": "https://archive.org/download/disney-s-mary-poppins/DISNEY%27S%20MARY%20POPPINS.ia.mp4",
+                "duration": 8586
+            },
+            {
+                "title": "The Country Bears",
+                "url": "https://archive.org/download/country-bears/Country%20Bears.ia.mp4",
+                "duration": 5526
+            },
+            {
+                "title": "Finding Nemo",
+                "url": "https://archive.org/download/finding-nemo_202603/FINDING_NEMO.mp4",
+                "duration": 8657
+            },
+            {
+                "title": "A Bug's Life",
+                "url": "https://archive.org/download/a-bugs-life-1999-vhs_202504/A%20Bug%27s%20Life%20%281999%20VHS%29.ia.mp4",
+                "duration": 6642
+            },
+            {
+                "title": "A Muppet Christmas Carol",
+                "url": "https://archive.org/download/the-muppet-christmas-carol-vhs-1993/The%20Muppet%20Christmas%20Carol%20VHS%201993.ia.mp4",
+                "duration": 5655
+            },
+            {
+                "title": "Dumbo",
+                "url": "https://archive.org/download/dumbo-1994-vhs_202504/Dumbo%20%281994%20VHS%29.ia.mp4",
+                "duration": 3924
+            },
+            {
+                "title": "Once Upon a Forest",
+                "url": "https://archive.org/download/once-upon-a-forest-1993-pal-video-ntsc-audio/Once%20Upon%20A%20Forest%20%281993%29%20%5BPAL%20Video%20w%E2%A7%B8%20NTSC%20Audio%5D.mp4",
+                "duration": 4246
             }
         ]
     },
     {
-        "number": 7,
+        "number": 8,
         "name": "BLUEY",
         "description": "Bluey episodes",
         "playlist": [
@@ -960,6 +1341,86 @@
                 "title": "Bluey - Verandah Santa",
                 "url": "https://archive.org/download/blueyseasonone_202305/S01E52%20Verandah%20Santa.mp4",
                 "duration": 420
+            },
+            {
+                "title": "Bluey - Dance Mode",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E01%20Dance%20Mode.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Hammerbarn",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E02%20Hammerbarn.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Featherwand",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E03%20Featherwand.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Squash",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E04%20Squash.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Hairdressers",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E05%20Hairdressers.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Stumpfest",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E06%20Stumpfest.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Favorite Thing",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E07%20Favorite%20Thing.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Daddy Dropoff",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E08%20Daddy%20Dropoff.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Bingo",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E09%20Bingo.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Rug Island",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E10%20Rug%20Island.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Charades",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E11%20Charades.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Sticky Gecko",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E12%20Sticky%20Gecko.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Dad Baby",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E13%20Dad%20Baby.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Mum School",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E14%20Mum%20School.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Trains",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E15%20Trains.mp4",
+                "duration": 438
+            },
+            {
+                "title": "Army",
+                "url": "https://archive.org/download/bluey-s02/Bluey%20S02E16%20Army.mp4",
+                "duration": 438
             }
         ]
     }
